@@ -168,4 +168,4 @@ React Hot Toast
 
 Inspiration from career change communities
 
-Built with ❤️ by [Your Name]
+Built with ❤️ by Riddhima Kaushik
